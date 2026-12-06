@@ -1,0 +1,12 @@
+.env
+**/.env
+venv/
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+backend/build/
+backend/chroma_data/
